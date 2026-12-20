@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corporate Training & Employee Skill Evaluation System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="brand-panel">
+      <div class="brand-mark">CT</div>
+      <p class="eyebrow">CORPORATE LEARNING PLATFORM</p>
+      <h1>Build skills.<br><span>Grow together.</span></h1>
+      <p class="brand-copy">Manage employee skills, training programs and performance in one place.</p>
+      <div class="brand-footer">Corporate Training &amp; Employee Skill Evaluation System</div>
+    </section>
+
+    <section class="form-panel">
+      <div class="mobile-brand">CT <span>Corporate Training System</span></div>
+      <div class="form-wrap">
+
+        <section id="loginView">
+          <p class="eyebrow accent">WELCOME BACK</p>
+          <h2>Sign in to your account</h2>
+          <p class="muted">Enter your details to continue.</p>
+          <form id="loginForm">
+            <label for="loginEmail">Email address</label>
+            <input id="loginEmail" type="email" placeholder="name@example.com" required>
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" placeholder="Enter your password" required>
+            <label for="loginRole">Login as</label>
+            <select id="loginRole" required>
+              <option value="">Select your role</option>
+              <option value="Admin">Admin</option>
+              <option value="HR Manager">HR Manager</option>
+              <option value="Employee">Employee</option>
+              <option value="Trainer">Trainer</option>
+            </select>
+            <button class="primary-btn" type="submit">Sign in <span>→</span></button>
+          </form>
+          <div class="divider"><span>OR</span></div>
+          <button class="guest-btn" id="guestButton" type="button">Continue as Guest</button>
+          <p class="switch-text">Don't have an account? <button class="text-btn" id="showRegister" type="button">Create account</button></p>
+          <div class="demo-hint">
+            <strong>Demo Admin Login</strong><br>
+            Email: admin@cts.com<br>Password: Admin123
+          </div>
+        </section>
+
+        <section id="registerView" class="hidden">
+          <p class="eyebrow accent">GET STARTED</p>
+          <h2>Create your account</h2>
+          <p class="muted">Your account will need Admin approval before login.</p>
+          <form id="registerForm">
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" placeholder="Your full name" required>
+            <label for="registerEmail">Email address</label>
+            <input id="registerEmail" type="email" placeholder="name@example.com" required>
+            <label for="registerPassword">Create password</label>
+            <input id="registerPassword" type="password" minlength="4" placeholder="At least 4 characters" required>
+            <label for="registerRole">Choose your role</label>
+            <select id="registerRole" required>
+              <option value="">Select your role</option>
+              <option value="Employee">Employee</option>
+              <option value="HR Manager">HR Manager</option>
+              <option value="Trainer">Trainer</option>
+            </select>
+            <button class="primary-btn" type="submit">Create account <span>→</span></button>
+          </form>
+          <p class="note">Admin accounts are created separately and cannot be registered here.</p>
+          <p class="switch-text">Already have an account? <button class="text-btn" id="showLogin" type="button">Sign in</button></p>
+        </section>
+
+        <section id="dashboardView" class="hidden">
+          <div class="success-icon">✓</div>
+          <p class="eyebrow accent" id="dashboardEyebrow">DASHBOARD</p>
+          <h2 id="welcomeTitle">Welcome!</h2>
+          <p class="muted" id="welcomeMessage"></p>
+
+          <div id="normalDashboard" class="dashboard-card">
+            <span class="role-chip" id="roleChip">ROLE</span>
+            <h3 id="dashboardHeading">Your Dashboard</h3>
+            <p id="dashboardDescription"></p>
+          </div>
+
+          <div id="adminDashboard" class="hidden">
+            <div class="dashboard-card">
+              <h3>Account Approval Requests</h3>
+              <p>Review new Employee, HR Manager and Trainer registrations.</p>
+              <div class="stats-grid">
+                <div class="stat-box"><h2 id="pendingCount">0</h2><p>Pending Requests</p></div>
+                <div class="stat-box"><h2 id="approvedCount">0</h2><p>Approved Accounts</p></div>
+                <div class="stat-box"><h2 id="employeeCount">0</h2><p>Employees</p></div>
+                <div class="stat-box"><h2 id="hrCount">0</h2><p>HR Managers</p></div>
+                <div class="stat-box"><h2 id="trainerCount">0</h2><p>Trainers</p></div>
+                <div class="stat-box"><h2 id="rejectedCount">0</h2><p>Rejected</p></div>
+              </div>
+            </div>
+            <h3 class="request-title">Pending Requests</h3>
+            <div id="pendingList"></div>
+            <h3 class="request-title">Recently Reviewed Accounts</h3>
+            <div id="reviewedList"></div>
+          </div>
+
+          <button class="primary-btn logout-btn" id="logoutButton" type="button">Log out <span>↗</span></button>
+        </section>
+
+        <p class="message" id="message" aria-live="polite"></p>
+      </div>
+      <p class="copyright">© 2026 Corporate Training System</p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
