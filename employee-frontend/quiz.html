@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module Quiz | Corporate Training</title>
+  <link rel="stylesheet" href="css/employee.css">
+  <script src="js/employee.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CT</div>
+        <div><strong>Corporate Training</strong><small>Employee Portal</small></div>
+      </div>
+      <nav class="nav-menu">
+        <span class="nav-label">MY LEARNING</span>
+        <a class="nav-link" href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg> Dashboard</a>
+        <a class="nav-link" href="modules.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> My Modules</a>
+        <a class="nav-link active" href="quiz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg> Quizzes & Tasks</a>
+        <a class="nav-link" href="feedback.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg> Feedback</a>
+        <a class="nav-link" href="certificates.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.2 13.9 7 23 12 20 17 23 15.8 13.9"/></svg> Badges & Certificates</a>
+        <a class="nav-link" href="chat.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Chat with Trainer</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-mini">
+          <div class="avatar">RK</div>
+          <div><strong>Rahim Khan</strong><small>Employee · Sales</small></div>
+        </div>
+        <a class="logout-link" href="../CorporateTraining_Login_Approval_System/login.html">Log out</a>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div><span class="eyebrow">ASSESSMENT</span><h1>Quizzes & Tasks</h1></div>
+        <div class="top-actions">
+          <span class="date-chip" id="todayDate"></span>
+          <div class="avatar">RK</div>
+        </div>
+      </header>
+
+      <div class="crumbs"><a href="modules.html">My Modules</a> <span>›</span> <span>Workplace Communication</span> <span>›</span> <span>Module Quiz</span></div>
+
+      <section class="welcome-row" style="margin-top:20px">
+        <div>
+          <h2>Workplace Communication · Module Quiz</h2>
+          <div class="quiz-meta"><span>Ms. Sadia Rahman</span><span>10 minutes</span><span>5 questions</span><span>Pass mark 60%</span><span>Due 28 Dec 2026</span></div>
+        </div>
+        <span class="status pending" id="answeredCount">0 / 5 answered</span>
+      </section>
+
+      <form id="quizForm" novalidate>
+          <fieldset class="question" data-answer="b">
+            <legend><span class="q-number">Q1.</span>What is the best way to start an email so the receiver understands it quickly?</legend>
+            <label class="option"><input type="radio" name="q1" value="a"> A long greeting and background story</label>
+            <label class="option"><input type="radio" name="q1" value="b"> A clear subject line and the main point first</label>
+            <label class="option"><input type="radio" name="q1" value="c"> A joke to make the receiver comfortable</label>
+            <label class="option"><input type="radio" name="q1" value="d"> A list of every detail in one paragraph</label>
+          </fieldset>
+          <fieldset class="question" data-answer="c">
+            <legend><span class="q-number">Q2.</span>Which of these is an example of active listening?</legend>
+            <label class="option"><input type="radio" name="q2" value="a"> Thinking about your reply while the other person speaks</label>
+            <label class="option"><input type="radio" name="q2" value="b"> Looking at your phone to save time</label>
+            <label class="option"><input type="radio" name="q2" value="c"> Paraphrasing what you heard to confirm understanding</label>
+            <label class="option"><input type="radio" name="q2" value="d"> Interrupting to correct small mistakes</label>
+          </fieldset>
+          <fieldset class="question" data-answer="a">
+            <legend><span class="q-number">Q3.</span>When giving feedback to a colleague you should</legend>
+            <label class="option"><input type="radio" name="q3" value="a"> Focus on specific behaviour and suggest improvements</label>
+            <label class="option"><input type="radio" name="q3" value="b"> Make general comments about their personality</label>
+            <label class="option"><input type="radio" name="q3" value="c"> Wait several months before saying anything</label>
+            <label class="option"><input type="radio" name="q3" value="d"> Share it publicly in the team group</label>
+          </fieldset>
+          <fieldset class="question" data-answer="c">
+            <legend><span class="q-number">Q4.</span>A customer email contains angry language. What should you do first?</legend>
+            <label class="option"><input type="radio" name="q4" value="a"> Reply immediately with the same tone</label>
+            <label class="option"><input type="radio" name="q4" value="b"> Ignore the message</label>
+            <label class="option"><input type="radio" name="q4" value="c"> Stay calm, acknowledge the issue and offer a solution</label>
+            <label class="option"><input type="radio" name="q4" value="d"> Forward it to everyone in the company</label>
+          </fieldset>
+          <fieldset class="question" data-answer="b">
+            <legend><span class="q-number">Q5.</span>Why should you re-read an email before sending it?</legend>
+            <label class="option"><input type="radio" name="q5" value="a"> To make it longer</label>
+            <label class="option"><input type="radio" name="q5" value="b"> To check clarity, tone and mistakes</label>
+            <label class="option"><input type="radio" name="q5" value="c"> To add more attachments</label>
+            <label class="option"><input type="radio" name="q5" value="d"> Re-reading is not necessary</label>
+          </fieldset>
+
+        <div class="action-row submit-row">
+          <button class="primary-btn" type="submit">Submit answers</button>
+          <a class="secondary-btn" href="modules.html">Save and exit</a>
+        </div>
+      </form>
+
+      <section class="panel result-panel" id="resultPanel">
+        <div class="score-ring" id="scoreRing">0%</div>
+        <h3 id="resultTitle">Result</h3>
+        <p id="resultText"></p>
+        <p>Review the highlighted answers above. Green is correct, red is your wrong choice.</p>
+        <div class="action-row">
+          <button class="secondary-btn" id="retryButton" type="button">Try again</button>
+          <a class="primary-btn" href="feedback.html">View feedback</a>
+          <a class="secondary-btn" href="dashboard.html">Back to dashboard</a>
+        </div>
+      </section>
+
+      <footer class="footer-note">Corporate Training &amp; Employee Skill Evaluation System <span>Frontend demo · No backend connected</span></footer>
+    </main>
+  </div>
+</body>
+</html>
